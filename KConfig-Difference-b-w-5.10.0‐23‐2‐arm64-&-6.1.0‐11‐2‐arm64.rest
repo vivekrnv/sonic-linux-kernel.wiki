@@ -1,12 +1,15 @@
 SONiC-linux-kernel KConfig Difference:
+==========
 
-Reference Kconfig Details:
-Kernel => 5.10.0-23-2-arm64
-BuildID => https://dev.azure.com/mssonic/build/_build/results?buildId=426041&view=results
+Reference Kernel
+------------
+1. Version: 5.10.0-23-2-arm64
+2. BuildID: https://dev.azure.com/mssonic/build/_build/results?buildId=426041&view=results
 
-Latest Kconfig Details:
-Kernel => 6.1.0-11-2-arm64
-BuildID => https://dev.azure.com/mssonic/build/_build/results?buildId=452258&view=results
+Latest Kernel
+------------
+1. Version: 6.1.0-11-2-arm64
+2. BuildID: https://dev.azure.com/mssonic/build/_build/results?buildId=452258&view=results
 
 +------------------------------------------+------------------------------------------+
 | ADDITIONS                                | DELETIONS                                |
